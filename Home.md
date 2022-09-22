@@ -1,5 +1,3 @@
-# Instrucciones de práctica no.2 de Circuitos y electronica
-
 ## Integrantes
 1. Daniel Felipe Sánchez Ruíz -0000198883
 
